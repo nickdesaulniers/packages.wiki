@@ -1,5 +1,3 @@
-# Packages
-
 ## Core
 
 * stackgl/gl-fbo
