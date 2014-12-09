@@ -16,6 +16,7 @@
 * hughsk/gl-geometry
 * hughsk/gl-texture2d-display
 * hughsk/canvas-pixels
+* mattdesl/gl-texture2d-pixels
 
 ## Tools/Development
 
