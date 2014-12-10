@@ -78,7 +78,7 @@
 * mikolalysenko/normals
 * mikolalysenko/isosurface
 * mikolalysenko/simplicial-complex
-* mikolalysenko/svg-simplicial-complex
+* mikolalysenko/svg-3d-simplicial-complex
 * mikolalysenko/greedy-mesher
 * mikolalysenko/voxelize
 * mikolalysenko/convex-hull
