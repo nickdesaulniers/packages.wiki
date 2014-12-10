@@ -8,13 +8,20 @@
 * stackgl/gl-fbo
 * stackgl/gl-vao
 * stackgl/gl-buffer
+* stackgl/gl-texture2d
 * stackgl/gl-shader-core
 * mikolalysenko/gl-shader
+
+## Quickstarts
+
+* mikolalysenko/gl-now
+* yoshuawuyts/gl-toy
 
 ## WebGL API
 
 * stackgl/gl-post
 * stackgl/gl-compare
+* stackgl/gl-fbo-matching
 * stackgl/gl-state
 * stackgl/gl-reset
 * hughsk/gl-clear
@@ -22,6 +29,8 @@
 * hughsk/gl-texture2d-display
 * hughsk/canvas-pixels
 * mattdesl/gl-texture2d-pixels
+* mattdesl/webgl-context
+* hughsk/gl-context
 
 ## Tools/Development
 
@@ -38,6 +47,14 @@
 * mikolalysenko/orbit-camera
 * mikolalysenko/game-shell-orbit-camera
 * hughsk/canvas-orbit-camera
+
+## Interaction
+
+* hughsk/key-pressed
+* hughsk/mouse-pressed
+* hughsk/mouse-position
+* hughsk/scroll-speed
+* chrisdickinson/vkey
 
 ## Test Assets
 
@@ -61,11 +78,31 @@
 * mikolalysenko/normals
 * mikolalysenko/isosurface
 * mikolalysenko/simplicial-complex
+* mikolalysenko/svg-simplicial-complex
 * mikolalysenko/greedy-mesher
 * mikolalysenko/voxelize
 * mikolalysenko/convex-hull
 * mikolalysenko/affine-hull
+* mikolalysenko/vectorize-text
+* mikolalysenko/orthogami
+* mikolalysenko/plane-to-polygon
+* mikolalysenko/find-basis-3d
+* mikolalysenko/box-frustum
+* mikolalysenko/delaunay-triangulate
 * hughsk/surface-vectors
+* hughsk/face-normals
+* hughsk/mesh-reindex
+* hughsk/mesh-combine
+* hughsk/unindex-mesh
+* hughsk/unindex-mesh
+* hughsk/from-3d-to-2d
+
+## Math
+
+* stackgl/gl-mat2
+* stackgl/gl-mat3
+* stackgl/gl-mat4
+* mikolalysenko/cubic-hermite
 
 ## Shader Components
 
@@ -107,9 +144,15 @@
 * mikolalysenko/gl-scatter-plot
 * mikolalysenko/gl-axes
 
-## Internals
+## Utilities
 
 * stackgl/webglew
+* hughsk/canvas-fit
+* hughsk/canvas-autoscale
+* hughsk/canvas-pixels
+
+## Internals
+
 * stackgl/glsl-parser
 * stackgl/glsl-tokenizer
 * stackgl/glsl-deparser
