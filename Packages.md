@@ -1,3 +1,8 @@
+## Learning
+
+* stackgl/shader-school
+* stackgl/webgl-workshop
+
 ## Core
 
 * stackgl/gl-fbo
