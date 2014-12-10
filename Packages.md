@@ -21,7 +21,6 @@
 
 * stackgl/gl-post
 * stackgl/gl-compare
-* stackgl/gl-fbo-matching
 * stackgl/gl-state
 * stackgl/gl-reset
 * hughsk/gl-clear
@@ -31,6 +30,7 @@
 * mattdesl/gl-texture2d-pixels
 * mattdesl/webgl-context
 * hughsk/gl-context
+* hughsk/gl-fbo-matching
 
 ## Tools/Development
 
