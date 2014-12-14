@@ -40,6 +40,7 @@
 * stackgl/glslify-api
 * hughsk/glsl-testify
 * hughsk/glsl-editor
+* stackgl/stackgl-generator
 
 ## Camera Controls
 
