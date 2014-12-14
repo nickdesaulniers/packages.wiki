@@ -71,6 +71,10 @@
 * mikolalysenko/ndpack-image
 * hughsk/font-atlas
 * hughsk/gl-gif
+* mattdesl/gl-sprite-text
+* mattdesl/gl-sprite-batch
+* mattdesl/gl-checker-background
+* mattdesl/gl-basic-shader
 
 ## Geometry
 
