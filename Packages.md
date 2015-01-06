@@ -104,6 +104,8 @@
 
 ## Math
 
+* stackgl/gl-vec2
+* stackgl/gl-vec3
 * stackgl/gl-mat2
 * stackgl/gl-mat3
 * stackgl/gl-mat4
