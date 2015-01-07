@@ -74,6 +74,7 @@
 * mattdesl/gl-sprite-text
 * mattdesl/gl-sprite-batch
 * mattdesl/gl-checker-background
+* mattdesl/gl-vignette-background
 * mattdesl/gl-basic-shader
 
 ## Geometry
