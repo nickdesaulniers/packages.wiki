@@ -23,7 +23,7 @@
 * stackgl/gl-compare
 * stackgl/gl-state
 * stackgl/gl-reset
-* hughsk/gl-clear
+* stackgl/gl-clear
 * hughsk/gl-geometry
 * hughsk/gl-texture2d-display
 * hughsk/canvas-pixels
