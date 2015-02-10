@@ -32,6 +32,10 @@
 * hughsk/gl-context
 * hughsk/gl-fbo-matching
 
+## WebVR API
+
+* jb55/vrdevices
+
 ## Tools/Development
 
 * stackgl/glslify
