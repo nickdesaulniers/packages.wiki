@@ -10,7 +10,7 @@
 * stackgl/gl-buffer
 * stackgl/gl-texture2d
 * stackgl/gl-shader-core
-* mikolalysenko/gl-shader
+* stackgl/gl-shader
 
 ## Quickstarts
 
