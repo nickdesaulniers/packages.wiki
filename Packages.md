@@ -67,7 +67,7 @@
 ## Test Assets
 
 * mikolalysenko/bunny
-* mikolalysenko/baboon-image
+* scijs/baboon-image
 * mikolalysenko/teapot
 * hughsk/stanford-dragon
 
