@@ -5,7 +5,6 @@
 * stackgl/learning-webgl-01
 * stackgl/learning-webgl-02
 * stackgl/learning-webgl-03
-* mattdesl/module-best-practices
 
 ## Core
 
