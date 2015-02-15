@@ -143,6 +143,7 @@
 * hughsk/glsl-square-frame
 * hughsk/glsl-hsv2rgb
 * mikolalysenko/glsl-read-float
+* stackgl/glsl-smooth-min
 
 ## Shader Transforms
 
