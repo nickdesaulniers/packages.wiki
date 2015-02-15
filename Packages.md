@@ -5,6 +5,7 @@
 * stackgl/learning-webgl-01
 * stackgl/learning-webgl-02
 * stackgl/learning-webgl-03
+* mattdesl/module-best-practices
 
 ## Core
 
@@ -45,6 +46,8 @@
 * hughsk/glslify-live
 * hughsk/glslify-optimize
 * stackgl/glslify-api
+* maxogden/wzrd
+* mattdesl/budo
 * hughsk/glsl-testify
 * hughsk/glsl-editor
 * stackgl/stackgl-generator
@@ -61,6 +64,7 @@
 * hughsk/key-pressed
 * hughsk/mouse-pressed
 * hughsk/mouse-position
+* mattdesl/touch-position
 * hughsk/scroll-speed
 * chrisdickinson/vkey
 
@@ -117,7 +121,12 @@
 * stackgl/gl-mat2
 * stackgl/gl-mat3
 * stackgl/gl-mat4
+* mattdesl/mat4-recompose
+* mattdesl/mat4-decompose
+* mattdesl/mat4-interpolator
+* mattdesl/css-mat4
 * mikolalysenko/cubic-hermite
+* mattdesl/eases
 
 ## Shader Components
 
@@ -147,6 +156,7 @@
 * hughsk/glsl-hsv2rgb
 * mikolalysenko/glsl-read-float
 * stackgl/glsl-smooth-min
+* mattdesl/glsl-film-grain
 
 ## Shader Transforms
 
