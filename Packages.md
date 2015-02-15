@@ -73,8 +73,8 @@
 
 ## Asset Handling
 
-* mikolalysenko/get-pixels
-* mikolalysenko/save-pixels
+* scijs/get-pixels
+* scijs/save-pixels
 * mikolalysenko/ndpack-image
 * hughsk/font-atlas
 * hughsk/gl-gif
