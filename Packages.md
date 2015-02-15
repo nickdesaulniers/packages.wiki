@@ -2,6 +2,9 @@
 
 * stackgl/shader-school
 * stackgl/webgl-workshop
+* stackgl/learning-webgl-01
+* stackgl/learning-webgl-02
+* stackgl/learning-webgl-03
 
 ## Core
 
