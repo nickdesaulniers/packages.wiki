@@ -64,6 +64,7 @@
 * hughsk/mouse-pressed
 * hughsk/mouse-position
 * mattdesl/touch-position
+* Jam3/touches
 * hughsk/scroll-speed
 * chrisdickinson/vkey
 
@@ -122,7 +123,7 @@
 * stackgl/gl-mat4
 * mattdesl/mat4-recompose
 * mattdesl/mat4-decompose
-* mattdesl/mat4-interpolator
+* mattdesl/mat4-interpolate
 * mattdesl/css-mat4
 * mikolalysenko/cubic-hermite
 * mattdesl/eases
