@@ -176,6 +176,7 @@
 * hughsk/canvas-fit
 * hughsk/canvas-autoscale
 * hughsk/canvas-pixels
+* mattdesl/raf-loop
 
 ## Internals
 
