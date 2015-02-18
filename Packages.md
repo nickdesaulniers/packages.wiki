@@ -53,6 +53,7 @@
 
 ## Camera Controls
 
+* mikolalysenko/3d-view
 * hughsk/turntable-camera
 * mikolalysenko/orbit-camera
 * mikolalysenko/game-shell-orbit-camera
@@ -109,6 +110,7 @@
 * mikolalysenko/find-basis-3d
 * mikolalysenko/box-frustum
 * mikolalysenko/delaunay-triangulate
+* mikolalysenko/voronoi-diagram
 * hughsk/surface-vectors
 * hughsk/face-normals
 * hughsk/mesh-reindex
