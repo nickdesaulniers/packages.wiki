@@ -60,6 +60,9 @@
 
 ## Interaction
 
+* mikolalysenko/mouse-change
+* mikolalysenko/mouse-wheel
+* mikolalysenko/mouse-event
 * hughsk/key-pressed
 * hughsk/mouse-pressed
 * hughsk/mouse-position
