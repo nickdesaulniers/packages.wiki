@@ -58,6 +58,7 @@
 * mikolalysenko/orbit-camera
 * mikolalysenko/game-shell-orbit-camera
 * hughsk/canvas-orbit-camera
+* shama/first-person-camera
 
 ## Interaction
 
