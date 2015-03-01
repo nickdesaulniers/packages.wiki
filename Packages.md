@@ -119,6 +119,13 @@
 * hughsk/unindex-mesh
 * hughsk/unindex-mesh
 * hughsk/from-3d-to-2d
+* thibauts/merge-vertices
+* thibauts/merge-meshes
+* thibauts/remove-degenerate-cells
+* thibauts/remove-orphan-vertices
+* thibauts/vertices-bounding-box
+* thibauts/rescale-vertices
+* thibauts/quantize-vertices
 
 ## Math
 
