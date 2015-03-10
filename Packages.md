@@ -48,6 +48,7 @@
 * maxogden/wzrd
 * mattdesl/budo
 * hughsk/glsl-testify
+* Jam3/gl-shader-output
 * hughsk/glsl-editor
 * stackgl/stackgl-generator
 
@@ -87,6 +88,7 @@
 * mikolalysenko/ndpack-image
 * hughsk/font-atlas
 * hughsk/gl-gif
+* mattdesl/image-sdf
 * mattdesl/gl-sprite-text
 * mattdesl/gl-sprite-batch
 * mattdesl/gl-checker-background
