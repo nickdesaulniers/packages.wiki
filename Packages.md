@@ -166,10 +166,13 @@
 * mattdesl/glsl-lut
 * hughsk/glsl-range
 * hughsk/glsl-square-frame
-* hughsk/glsl-hsv2rgb
 * mikolalysenko/glsl-read-float
 * stackgl/glsl-smooth-min
 * mattdesl/glsl-film-grain
+* hughsk/glsl-hsv2rgb
+* Jam3/glsl-hsl2rgb
+* Jam3/glsl-blend-overlay
+* mattdesl/glsl-blend-soft-light
 
 ## Shader Transforms
 
