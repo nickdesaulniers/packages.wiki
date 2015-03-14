@@ -58,6 +58,10 @@
 * hughsk/turntable-camera
 * mikolalysenko/orbit-camera
 * mikolalysenko/game-shell-orbit-camera
+* mikolalysenko/3d-camera-core
+* mikolalysenko/orbit-camera-controller
+* mikolalysenko/free-camera-controller
+* mikolalysenko/perspective-camera-controller
 * hughsk/canvas-orbit-camera
 * shama/first-person-camera
 
