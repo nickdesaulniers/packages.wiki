@@ -145,6 +145,7 @@
 * mattdesl/mat4-interpolate
 * mattdesl/css-mat4
 * mikolalysenko/cubic-hermite
+* thibauts/cubic-hermite-spline
 * mattdesl/eases
 
 ## Shader Components
