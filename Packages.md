@@ -189,10 +189,10 @@
 
 ## Visualisation
 
-* gl-vis/gl-surface-plot
-* gl-vis/gl-line-plot
-* gl-vis/gl-scatter-plot
-* gl-vis/gl-axes
+* gl-vis/gl-surface3d
+* gl-vis/gl-line3d
+* gl-vis/gl-scatter3d
+* gl-vis/gl-axes3d
 
 ## Utilities
 
