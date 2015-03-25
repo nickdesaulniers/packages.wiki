@@ -189,10 +189,10 @@
 
 ## Visualisation
 
-* mikolalysenko/gl-surface-plot
-* mikolalysenko/gl-line-plot
-* mikolalysenko/gl-scatter-plot
-* mikolalysenko/gl-axes
+* gl-vis/gl-surface-plot
+* gl-vis/gl-line-plot
+* gl-vis/gl-scatter-plot
+* gl-vis/gl-axes
 
 ## Utilities
 
