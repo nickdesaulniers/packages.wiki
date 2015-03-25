@@ -164,6 +164,7 @@
 * stackgl/glsl-determinant
 * stackgl/glsl-transpose
 * stackgl/glsl-frobenius
+* stackgl/glsl-look-at
 * hughsk/glsl-luma
 * hughsk/glsl-dither
 * hughsk/glsl-noise
