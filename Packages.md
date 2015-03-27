@@ -165,6 +165,7 @@
 * stackgl/glsl-transpose
 * stackgl/glsl-frobenius
 * stackgl/glsl-look-at
+* stackgl/glsl-camera-ray
 * hughsk/glsl-luma
 * hughsk/glsl-dither
 * hughsk/glsl-noise
