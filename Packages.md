@@ -167,6 +167,7 @@
 * stackgl/glsl-look-at
 * stackgl/glsl-camera-ray
 * stackgl/glsl-raytrace
+* stackgl/glsl-sdf-normal
 * hughsk/glsl-luma
 * hughsk/glsl-dither
 * hughsk/glsl-noise
