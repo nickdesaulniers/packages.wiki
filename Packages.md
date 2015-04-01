@@ -34,6 +34,7 @@
 * mattdesl/webgl-context
 * hughsk/gl-context
 * hughsk/gl-fbo-matching
+* stackgl/gl-particles
 
 ## WebVR API
 
