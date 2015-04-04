@@ -159,6 +159,7 @@
 * stackgl/glsl-specular-gaussian
 * stackgl/glsl-specular-phong
 * stackgl/glsl-specular-blinn-phong
+* mattdesl/glsl-checker
 * stackgl/glsl-easings
 * hughsk/matcap
 * stackgl/glsl-inverse
