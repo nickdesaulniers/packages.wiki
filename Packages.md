@@ -173,6 +173,7 @@
 * stackgl/glsl-sdf-sphere
 * stackgl/glsl-sdf-box
 * stackgl/glsl-turntable-camera
+* stackgl/glsl-combine-smooth
 * hughsk/glsl-luma
 * hughsk/glsl-dither
 * hughsk/glsl-noise
