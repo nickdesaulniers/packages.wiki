@@ -170,6 +170,7 @@
 * stackgl/glsl-raytrace
 * stackgl/glsl-sdf-normal
 * stackgl/glsl-sdf-sphere
+* stackgl/glsl-sdf-box
 * stackgl/glsl-turntable-camera
 * hughsk/glsl-luma
 * hughsk/glsl-dither
