@@ -176,6 +176,7 @@
 * stackgl/glsl-turntable-camera
 * stackgl/glsl-combine-smooth
 * hughsk/glsl-luma
+* stackgl/glsl-aastep
 * hughsk/glsl-dither
 * hughsk/glsl-noise
 * mattdesl/glsl-random
@@ -184,9 +185,12 @@
 * mattdesl/glsl-lut
 * hughsk/glsl-range
 * hughsk/glsl-square-frame
+* mattdesl/glsl-cornell-box
 * mikolalysenko/glsl-read-float
 * stackgl/glsl-smooth-min
 * mattdesl/glsl-film-grain
+* stackgl/glsl-halftone
+* mattdesl/glsl-crosshatch-filter
 * hughsk/glsl-hsv2rgb
 * Jam3/glsl-hsl2rgb
 * Jam3/glsl-blend-overlay
