@@ -191,6 +191,7 @@
 * mattdesl/glsl-film-grain
 * stackgl/glsl-halftone
 * mattdesl/glsl-crosshatch-filter
+* mattdesl/glsl-ascii-filter
 * hughsk/glsl-hsv2rgb
 * Jam3/glsl-hsl2rgb
 * Jam3/glsl-blend-overlay
