@@ -40,6 +40,11 @@
 
 * jb55/vrdevices
 
+## Interoperability
+
+* stackgl/glslify-loader
+* mattdesl/three-glslify
+
 ## Tools/Development
 
 * stackgl/glslify
