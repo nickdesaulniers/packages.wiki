@@ -18,7 +18,7 @@
 ## Quickstarts
 
 * stackgl/gl-now
-* yoshuawuyts/gl-toy
+* stackgl/gl-toy
 
 ## WebGL API
 
