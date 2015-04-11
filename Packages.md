@@ -194,6 +194,7 @@
 * mikolalysenko/glsl-read-float
 * stackgl/glsl-smooth-min
 * mattdesl/glsl-film-grain
+* stackgl/glsl-hash-blur
 * stackgl/glsl-halftone
 * mattdesl/glsl-crosshatch-filter
 * mattdesl/glsl-ascii-filter
