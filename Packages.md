@@ -178,6 +178,8 @@
 * stackgl/glsl-sdf-normal
 * stackgl/glsl-sdf-sphere
 * stackgl/glsl-sdf-box
+* marklundin/glsl-sdf-primitives
+* marklundin/glsl-sdf-ops
 * stackgl/glsl-turntable-camera
 * stackgl/glsl-combine-smooth
 * hughsk/glsl-luma
