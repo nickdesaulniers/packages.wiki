@@ -43,6 +43,7 @@
 ## Interoperability
 
 * stackgl/glslify-loader
+* stackgl/glslify-promise
 * mattdesl/three-glslify
 
 ## Tools/Development
