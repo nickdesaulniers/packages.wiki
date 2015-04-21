@@ -111,6 +111,11 @@
 * hughsk/gl-wireframe
 * hughsk/icosphere
 * TatumCreative/geo-3d-box
+* mikkoh/geo-arc
+* mikkoh/geo-star
+* mikkoh/geo-piecering
+* mikkoh/geo-chevron
+* mikkoh/geo-asterisk
 * mikolalysenko/normals
 * mikolalysenko/isosurface
 * mikolalysenko/simplicial-complex
