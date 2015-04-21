@@ -110,6 +110,7 @@
 
 * hughsk/gl-wireframe
 * hughsk/icosphere
+* TatumCreative/geo-3d-box
 * mikolalysenko/normals
 * mikolalysenko/isosurface
 * mikolalysenko/simplicial-complex
