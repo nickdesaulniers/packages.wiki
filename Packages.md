@@ -171,6 +171,8 @@
 * stackgl/glsl-specular-gaussian
 * stackgl/glsl-specular-phong
 * stackgl/glsl-specular-blinn-phong
+* stackgl/glsl-perturb-normal
+* stackgl/glsl-face-normal
 * mattdesl/glsl-checker
 * mattdesl/glsl-earth
 * stackgl/glsl-easings
