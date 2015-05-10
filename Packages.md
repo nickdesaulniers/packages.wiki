@@ -111,6 +111,7 @@
 
 * hughsk/gl-wireframe
 * hughsk/icosphere
+* mattdesl/torus-mesh
 * TatumCreative/geo-3d-box
 * mikkoh/geo-arc
 * mikkoh/geo-star
