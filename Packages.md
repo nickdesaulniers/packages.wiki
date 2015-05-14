@@ -159,6 +159,7 @@
 * mattdesl/mat4-decompose
 * mattdesl/mat4-interpolate
 * mattdesl/css-mat4
+* Jam3/css-transform-to-mat4
 * mikolalysenko/cubic-hermite
 * thibauts/cubic-hermite-spline
 * mattdesl/eases
