@@ -5,6 +5,8 @@
 * stackgl/learning-webgl-01
 * stackgl/learning-webgl-02
 * stackgl/learning-webgl-03
+* stackgl/bunny-walkthrough
+* stackgl/glsl-lighting-walkthrough
 
 ## Core
 
@@ -195,6 +197,7 @@
 * stackgl/glsl-turntable-camera
 * stackgl/glsl-combine-smooth
 * hughsk/glsl-luma
+* stackgl/glsl-gamma
 * stackgl/glsl-aastep
 * hughsk/glsl-dither
 * hughsk/glsl-noise
