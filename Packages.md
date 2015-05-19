@@ -7,6 +7,7 @@
 * stackgl/learning-webgl-03
 * stackgl/bunny-walkthrough
 * stackgl/glsl-lighting-walkthrough
+* mattdesl/three-glslify-example
 
 ## Core
 
@@ -73,6 +74,10 @@
 * mikolalysenko/perspective-camera-controller
 * hughsk/canvas-orbit-camera
 * shama/first-person-camera
+* Jam3/perspective-camera
+* Jam3/camera-picking-ray
+* Jam3/camera-unproject
+* Jam3/camera-project
 
 ## Interaction
 
@@ -86,7 +91,6 @@
 * Jam3/touches
 * hughsk/scroll-speed
 * chrisdickinson/vkey
-* tmpvar/ray-aabb
 
 ## Test Assets
 
@@ -103,7 +107,6 @@
 * hughsk/font-atlas
 * hughsk/gl-gif
 * mattdesl/image-sdf
-* mattdesl/gl-sprite-text
 * mattdesl/gl-sprite-batch
 * mattdesl/gl-checker-background
 * mattdesl/gl-vignette-background
@@ -128,7 +131,6 @@
 * mikolalysenko/voxelize
 * mikolalysenko/convex-hull
 * mikolalysenko/affine-hull
-* mikolalysenko/vectorize-text
 * mikolalysenko/orthogami
 * mikolalysenko/plane-to-polygon
 * mikolalysenko/find-basis-3d
@@ -149,6 +151,7 @@
 * thibauts/vertices-bounding-box
 * thibauts/rescale-vertices
 * thibauts/quantize-vertices
+* Jam3/quad-indices
 
 ## Math
 
@@ -165,6 +168,21 @@
 * mikolalysenko/cubic-hermite
 * thibauts/cubic-hermite-spline
 * mattdesl/eases
+* mattdesl/get-plane-normal
+
+## Collision
+
+* tmpvar/ray-aabb
+* Jam3/ray-3d
+* mattdesl/ray-sphere-intersection
+* mattdesl/ray-plane-intersection
+* substack/ray-triangle-intersection
+
+## Text Rendering
+
+* mattdesl/text-modules
+* mikolalysenko/vectorize-text
+* mattdesl/gl-sprite-text
 
 ## Shader Components
 
@@ -239,6 +257,7 @@
 * hughsk/canvas-autoscale
 * hughsk/canvas-pixels
 * mattdesl/raf-loop
+* mattdesl/canvas-loop
 
 ## Internals
 
