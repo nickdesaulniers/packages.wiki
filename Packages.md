@@ -166,6 +166,7 @@
 * stackgl/gl-mat2
 * stackgl/gl-mat3
 * stackgl/gl-mat4
+* stackgl/gl-quat
 * mattdesl/mat4-recompose
 * mattdesl/mat4-decompose
 * mattdesl/mat4-interpolate
