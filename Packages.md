@@ -38,6 +38,7 @@
 * hughsk/gl-context
 * hughsk/gl-fbo-matching
 * stackgl/gl-particles
+* mattdesl/gl-constants
 
 ## WebVR API
 
@@ -57,6 +58,7 @@
 * stackgl/glslify-api
 * maxogden/wzrd
 * mattdesl/budo
+* Jam3/hihat
 * hughsk/glsl-testify
 * Jam3/gl-shader-output
 * hughsk/glsl-editor
@@ -111,6 +113,8 @@
 * mattdesl/gl-checker-background
 * mattdesl/gl-vignette-background
 * mattdesl/gl-basic-shader
+* Jam3/ndarray-bin-pack
+* Jam3/parse-dds
 
 ## Geometry
 
@@ -152,6 +156,8 @@
 * thibauts/rescale-vertices
 * thibauts/quantize-vertices
 * Jam3/quad-indices
+* mattdesl/triangle-incenter
+* mattdesl/triangle-centroid
 
 ## Math
 
@@ -230,6 +236,7 @@
 * stackgl/glsl-smooth-min
 * mattdesl/glsl-film-grain
 * stackgl/glsl-hash-blur
+* Jam3/glsl-fast-gaussian-blur
 * stackgl/glsl-halftone
 * mattdesl/glsl-crosshatch-filter
 * mattdesl/glsl-ascii-filter
@@ -266,3 +273,5 @@
 * stackgl/glsl-deparser
 * stackgl/glsl-extract
 * hughsk/glsl-resolve
+* mattdesl/gl-shader-extract
+* mattdesl/glsl-extract-reflect
