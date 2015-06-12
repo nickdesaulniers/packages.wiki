@@ -32,7 +32,7 @@
 * stackgl/gl-clear
 * hughsk/gl-geometry
 * hughsk/gl-texture2d-display
-* hughsk/gl-texture2d-read-float
+* stackgl/gl-texture2d-read-float
 * hughsk/canvas-pixels
 * mattdesl/gl-texture2d-pixels
 * mattdesl/webgl-context
