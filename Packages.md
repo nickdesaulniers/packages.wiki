@@ -15,7 +15,6 @@
 * stackgl/gl-vao
 * stackgl/gl-buffer
 * stackgl/gl-texture2d
-* stackgl/gl-shader-core
 * stackgl/gl-shader
 
 ## Quickstarts
