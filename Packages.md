@@ -68,6 +68,7 @@
 
 * mikolalysenko/3d-view
 * hughsk/turntable-camera
+* stackgl/lookat-camera
 * mikolalysenko/orbit-camera
 * mikolalysenko/game-shell-orbit-camera
 * mikolalysenko/3d-camera-core
