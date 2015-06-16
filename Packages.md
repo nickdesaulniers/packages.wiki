@@ -115,6 +115,10 @@
 * mattdesl/gl-basic-shader
 * Jam3/ndarray-bin-pack
 * Jam3/parse-dds
+* thibauts/serialize-stl
+* thibauts/parse-stl
+* mikolalysenko/parse-obj
+* mikolalysenko/parse-ply
 
 ## Geometry
 
