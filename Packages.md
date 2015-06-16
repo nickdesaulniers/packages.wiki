@@ -237,6 +237,8 @@
 * mattdesl/glsl-fxaa
 * mattdesl/glsl-lut
 * hughsk/glsl-range
+* stackgl/glsl-scale-linear
+* stackgl/glsl-scale-log
 * hughsk/glsl-square-frame
 * mattdesl/glsl-cornell-box
 * mikolalysenko/glsl-read-float
