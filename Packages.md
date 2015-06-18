@@ -265,6 +265,7 @@
 * gl-vis/gl-surface3d
 * gl-vis/gl-line3d
 * gl-vis/gl-scatter3d
+* mikolalysenko/gl-scatter2d
 * gl-vis/gl-axes3d
 
 ## Utilities
