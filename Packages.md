@@ -39,6 +39,7 @@
 * hughsk/gl-fbo-matching
 * stackgl/gl-particles
 * mattdesl/gl-constants
+* Jam3/gl-extension
 
 ## WebVR API
 
