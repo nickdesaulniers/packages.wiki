@@ -124,6 +124,7 @@
 * mikolalysenko/parse-ply
 * thibauts/serialize-wavefront-obj
 * thibauts/parse-wavefront-obj
+* thibauts/parse-cube-lut
 
 ## Geometry
 
