@@ -32,7 +32,6 @@
 * hughsk/gl-geometry
 * hughsk/gl-texture2d-display
 * stackgl/gl-texture2d-read-float
-* hughsk/canvas-pixels
 * mattdesl/gl-texture2d-pixels
 * mattdesl/webgl-context
 * hughsk/gl-context
@@ -155,7 +154,6 @@
 * hughsk/face-normals
 * hughsk/mesh-reindex
 * hughsk/mesh-combine
-* hughsk/unindex-mesh
 * hughsk/unindex-mesh
 * hughsk/from-3d-to-2d
 * thibauts/merge-vertices
