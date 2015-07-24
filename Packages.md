@@ -129,7 +129,7 @@
 
 * hughsk/gl-wireframe
 * hughsk/icosphere
-* mattdesl/torus-mesh
+* glo-js/primitive-torus
 * TatumCreative/geo-3d-box
 * mikkoh/geo-arc
 * mikkoh/geo-star
