@@ -227,6 +227,7 @@
 * stackgl/glsl-sdf-box
 * marklundin/glsl-sdf-primitives
 * marklundin/glsl-sdf-ops
+* stackgl/glsl-ruler
 * stackgl/glsl-turntable-camera
 * stackgl/glsl-combine-smooth
 * hughsk/glsl-luma
