@@ -2,6 +2,8 @@
 
 * nickdesaulniers/node-nanomsg
 
-## Shaders
+## Shader Programs
 
 * nickdesaulniers/compile-shader
+* nickdesaulniers/link-shader
+
